@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36717.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "api_react", "api_react\api_react.csproj", "{551C792A-6632-4AEB-AEFA-953F4C32C5F5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{551C792A-6632-4AEB-AEFA-953F4C32C5F5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{551C792A-6632-4AEB-AEFA-953F4C32C5F5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{551C792A-6632-4AEB-AEFA-953F4C32C5F5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{551C792A-6632-4AEB-AEFA-953F4C32C5F5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9100A3A5-E797-48C9-A9A2-20273AD71E30}
+	EndGlobalSection
+EndGlobal
